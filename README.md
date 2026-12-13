@@ -1,41 +1,22 @@
-# hi, i'm majsterkovic 👋
+# Hi, I'm majsterkovic 👋
 
-> MSc in Computer Science.
-> i direct AI agents to build and ship real things.
+I'm a software engineer from Poland with an MSc in Computer Science (AI). I like figuring out how people do things and building small tools to make the fiddly parts easier.
 
-into agents, multi-agent systems, MCP — and markets, chips, photos.
+I build a lot of side projects with AI coding agents. Some turn into tools I keep using. Others are rough around the edges because I just wanted to see if an idea would work.
 
----
+### A few things I've been tinkering with
 
-### 🚀 shipping
+- [simple-polish](https://github.com/majsterkovic/simple-polish) helps AI agents explain their work in plain Polish.
+- [raw-photo-grade](https://github.com/majsterkovic/raw-photo-grade) gives Claude Code tools to preview, develop and crop RAW photos from phones and cameras.
+- [bessy-odpornosc](https://github.com/majsterkovic/bessy-odpornosc) explores how stocks and ETFs held up during past bear markets. [Browse the results](https://majsterkovic.github.io/bessy-odpornosc/).
+- [email-mcp-docker](https://github.com/majsterkovic/email-mcp-docker) packages two existing MCP servers so I can connect agents to Gmail and Outlook locally.
 
-- a stock analytics site (GPW + US): own MCP server, momentum/seasonality/sector tooling, IKE calculator
-- Hermes — personal agent on Telegram, Obsidian-backed, GitOps'd VPS
-- a cooking site, a trail-weather app, assorted one-off tools
+I also build agents with Google ADK and MCP. One of my ongoing experiments is a personal Telegram assistant that works with my Obsidian notes.
 
-### 🧭 what drives me
+### Tools I use
 
-- 🤖 agents that do real work, not demos
-- 📈 markets (GPW + US) — data, momentum, experiments
-- 📷 photography — RAW, grading, phone + camera workflows
-- 🎧📚 way too many semiconductor / AI-hardware podcasts
+Python · FastAPI · Java · Spring Boot · React · Docker · Claude Code · Cursor
 
-### 🧰 everyday stack
+Away from the keyboard, I'm usually taking photos, following the markets or listening to yet another podcast about chips.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![Google ADK](https://img.shields.io/badge/ADK-4285F4?style=flat-square&logo=google&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-
----
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=majsterkovic&show_icons=true&theme=transparent&hide_border=true&title_color=D97757&icon_color=D97757" height="165" />
-<img src="https://streak-stats.demolab.com/?user=majsterkovic&theme=transparent&hide_border=true" height="165" />
-</div>
-
-📌 most of the good stuff is private, sorry
-
-📬 majsterkovic@outlook.com
+📬 [majsterkovic@outlook.com](mailto:majsterkovic@outlook.com)
